@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Opening — Rizqi Indah Pratiwi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="opening" id="opening" onclick="nextSlide()">
+    <header class="opening-top">
+      <span>RIZQI INDAH PRATIWI</span>
+      <span>DIGITAL PROJECTS</span>
+    </header>
+
+    <section class="opening-center">
+      <div class="hero-words">
+        <span>WELCOME</span>
+        <span>TO MY</span>
+        <span>PORTFOLIO</span>
+      </div>
+
+      <div class="photo-stack">
+        <div class="polaroid"><img src="fotoprofile.jpeg" alt="Foto 1" /></div>
+        <div class="polaroid"><img src="fotoprofile.jpeg" alt="Foto 2" /></div>
+        <div class="polaroid"><img src="fotoprofile.jpeg" alt="Foto 3" /></div>
+        <div class="polaroid">
+          <div class="collage-grid">
+            <img src="fotoprofile.jpeg" alt="Foto 4" />
+            <img src="fotoprofile.jpeg" alt="Foto 5" />
+            <img src="fotoprofile.jpeg" alt="Foto 6" />
+            <img src="fotoprofile.jpeg" alt="Foto 7" />
+          </div>
+        </div>
+      </div>
+
+      <p class="opening-caption">(CLICK ANYWHERE TO ENTER)</p>
+    </section>
+
+    <footer class="opening-bottom" aria-hidden="true"></footer>
+  </main>
+
+  <nav class="pagination-dots" aria-label="Slide navigation" onclick="event.stopPropagation()">
+    <button class="dot active" type="button" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+    <button class="dot" type="button" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+    <button class="dot" type="button" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+    <button class="dot" type="button" onclick="goToSlide(3)" aria-label="Slide 4"></button>
+    <button class="dot" type="button" onclick="goToSlide(4)" aria-label="Slide 5"></button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
